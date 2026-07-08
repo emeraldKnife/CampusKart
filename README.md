@@ -2,6 +2,9 @@
 
 A full-stack secure campus marketplace built with React, Node.js, and MongoDB. This platform allows students to buy, sell, and auction items within their campus community.
 
+Frontend: https://campuskart-pink.vercel.app/
+Backend: https://campuskart-3mzo.onrender.com/
+
 ## Features
 
 - **User Authentication**: Secure login and registration with JWT.
